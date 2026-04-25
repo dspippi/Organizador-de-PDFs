@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+dist/
+
+# Vite / electron-vite cache
+.vite/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Logs
+*.log
+dev-check.err.log
+dev-check.out.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
